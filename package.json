@@ -1,0 +1,20 @@
+{
+  "name": "ai-tutor-screener",
+  "version": "1.0.0",
+  "description": "Full-stack AI Tutor Screener application",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install && cd ..",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "build": "cd client && npm run build && cd ../server && npm run build || true",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "ai",
+    "tutor",
+    "screener",
+    "full-stack"
+  ]
+}

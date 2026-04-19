@@ -1,0 +1,22 @@
+# Ignore dependencies
+node_modules
+.env
+.env.local
+server/node_modules
+client/node_modules
+admin-panel/node_modules
+
+# Build outputs
+dist
+build
+
+# Uploads (videos and files)
+uploads
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db

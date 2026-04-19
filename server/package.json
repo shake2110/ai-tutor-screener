@@ -1,0 +1,34 @@
+{
+  "name": "ai-tutor-screener-server",
+  "version": "0.0.1",
+  "description": "Backend API for AI Tutor Screener",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "tutor",
+    "screener"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.1",
+    "mongoose": "^9.4.1",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.28.0",
+    "pdfkit": "^0.13.0",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
